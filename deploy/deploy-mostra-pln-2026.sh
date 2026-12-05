@@ -71,7 +71,9 @@ find "$web_root" -type d -exec chmod 755 {} +
 find "$web_root" -type f -exec chmod 644 {} +
 
 # Confere a página publicada pelo próprio Nginx.
-curl -fsS --max-time 20 "$url" | grep -q 'Mostra 2026.2'
+# sem 'curl | grep -q': o grep sai cedo e, com pipefail, o curl falha (erro 23)
+pagina=$(curl -fsS --max-time 20 "$url")
+grep -q 'Mostra 2026.2' <<< "$pagina"
 curl -fsS --max-time 20 -o /dev/null "${url}sobre.html"
 curl -fsS --max-time 20 -o /dev/null "${url}styles.css"
 

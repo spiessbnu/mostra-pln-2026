@@ -50,6 +50,7 @@ jobs:
       - name: Validate production
         run: |
           set -euo pipefail
-          curl -fsS https://mrspiess.cloud/pln2026/ | grep -q 'Mostra 2026.2'
+          pagina=$(curl -fsS https://mrspiess.cloud/pln2026/)
+          grep -q 'Mostra 2026.2' <<< "$pagina"
           curl -fsS -o /dev/null https://mrspiess.cloud/pln2026/sobre.html
           test "$(curl -s -o /dev/null -w '%{http_code}' https://mrspiess.cloud/pln2026)" = 301
