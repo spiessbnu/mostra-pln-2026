@@ -1,0 +1,55 @@
+name: Deploy mostra
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production-pln2026
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Validate static site
+        run: python3 tools/validar_site.py site
+
+      - name: Configure restricted SSH credential
+        env:
+          PLN2026_DEPLOY_SSH_KEY: ${{ secrets.PLN2026_DEPLOY_SSH_KEY }}
+        run: |
+          set -euo pipefail
+          test -n "$PLN2026_DEPLOY_SSH_KEY"
+          test -s deploy/known_hosts
+          install -d -m 700 "$HOME/.ssh"
+          umask 077
+          printf '%s\n' "$PLN2026_DEPLOY_SSH_KEY" > "$HOME/.ssh/deploy-pln2026"
+
+      - name: Deploy through forced command
+        run: |
+          set -euo pipefail
+          ssh -T \
+            -i "$HOME/.ssh/deploy-pln2026" \
+            -o BatchMode=yes \
+            -o IdentitiesOnly=yes \
+            -o StrictHostKeyChecking=yes \
+            -o UserKnownHostsFile=deploy/known_hosts \
+            deploy-pln2026@72.61.27.2
+
+      - name: Validate production
+        run: |
+          set -euo pipefail
+          curl -fsS https://mrspiess.cloud/pln2026/ | grep -q 'Mostra 2026.2'
+          curl -fsS -o /dev/null https://mrspiess.cloud/pln2026/sobre.html
+          test "$(curl -s -o /dev/null -w '%{http_code}' https://mrspiess.cloud/pln2026)" = 301
