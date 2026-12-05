@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mostra PLN 2026.2 — Trabalhos finais de Processamento de Linguagem Natural</title>
+<meta name="description" content="Pôsteres digitais, web apps e repositórios dos trabalhos finais da disciplina de Processamento de Linguagem Natural da FURB, 2026/2.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+<div class="conteiner">
+<a class="marca" href="./"><span aria-hidden="true">PLN</span>Mostra 2026.2</a>
+<nav class="nav" aria-label="Seções da mostra"><ul>
+<li><a href="./" aria-current="page">Projetos</a></li>
+<li><a href="sobre.html">Sobre a disciplina</a></li>
+</ul></nav>
+</div>
+</header>
+<main id="conteudo" class="conteiner">
+
+<div class="intro">
+<h1>Trabalhos finais de Processamento de Linguagem Natural</h1>
+<p class="lead">Pôsteres digitais, web apps de demonstração e repositórios de código dos trabalhos finais de 2026/2. Cada projeto foi construído em etapas ao longo do semestre, da coleta de textos ao uso de LLMs, na disciplina de Processamento de Linguagem Natural da FURB.</p>
+</div>
+
+<div class="ferramentas">
+<div class="ferramentas-linha">
+<div class="filtros-grupo" role="group" aria-labelledby="filtro-rotulo">
+<p id="filtro-rotulo" class="rotulo">Modalidade</p>
+<ul class="filtros">
+<li><button type="button" class="filtro" data-modo="todos" aria-pressed="true">Todos <span class="n">(11)</span></button></li>
+<li><button type="button" class="filtro" data-modo="webapp" aria-pressed="false">Web app <span class="n">(4)</span></button></li>
+<li><button type="button" class="filtro" data-modo="poster" aria-pressed="false">Pôster digital <span class="n">(4)</span></button></li>
+<li><button type="button" class="filtro" data-modo="repo" aria-pressed="false">Repositório <span class="n">(3)</span></button></li>
+</ul>
+</div>
+<div class="busca">
+<label for="busca" class="rotulo">Buscar por título, equipe ou palavra-chave</label>
+<input id="busca" type="search" placeholder="ex.: RAG, sentimento, NER" autocomplete="off">
+</div>
+</div>
+<p id="contagem" class="contagem" role="status">11 projetos</p>
+</div>
+
+<section aria-labelledby="lista-titulo">
+<h2 id="lista-titulo" class="sr-only">Projetos</h2>
+<div id="vazio" class="vazio" hidden>
+<p class="titulo-vazio">Nenhum projeto encontrado</p>
+<p>Tente outra palavra-chave ou volte para todas as modalidades.</p>
+<button type="button" id="limpar" class="botao-secundario">Limpar filtros</button>
+</div>
+<ul class="grade">
+<li data-modo="webapp" data-busca="Blumenau em Texto: busca e análise de notícias locais com PLN Stephanie Possamai, Cristian Monster, Beatriz Mariah, Beatriz Conrat e Julia Welter Processamento de linguagem natural busca híbrida notícias locais">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/blumenau-1.webp" alt="Tela do trabalho Blumenau em Texto: busca e análise de notícias locais com PLN" width="960" height="600" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo webapp"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1.5" y="2.5" width="13" height="11"></rect><path d="M1.5 5.5h13M6 8.5l-1.5 1.5L6 11.5M10 8.5l1.5 1.5-1.5 1.5"></path></svg><span class="sr-only">Modalidade: </span>Web app</p>
+<h3><a class="card-link" href="https://natural-language-processing-one.vercel.app" target="_blank" rel="noopener">Blumenau em Texto: busca e análise de notícias locais com PLN</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Stephanie Possamai, Cristian Monster, Beatriz Mariah, Beatriz Conrat e Julia Welter</p>
+<p class="resumo">O projeto reúne notícias públicas de Blumenau e região coletadas do Blog do Jaime: dos 4.081 registros, 3.459 passaram pelos filtros de qualidade e 3.100 compõem a aplicação web, que recupera e compara notícias com TF-IDF, Word2Vec e busca híbrida e analisa agrupamentos com K-Means e PCA. Um agente recupera notícias do acervo e usa o Google Gemini para gerar relatórios com destaques e links para as fontes.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Processamento de linguagem natural</li><li>busca híbrida</li><li>notícias locais</li></ul>
+<ul class="meta"><li><span class="sr-only">Turma: </span>PLN 2026.2</li><li><a href="https://natural-language-processing-one.vercel.app" target="_blank" rel="noopener">Abrir demo<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/Stephanieposs/natural-language-processing" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+<li data-modo="webapp" data-busca="FilmesPLN Kaike Ventura Tuerpe, Luana Beatriz Nitsche, Pedro Henrique Ortunio e Thiago Bodnar Filmes RAG BERT">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/filmes-1.webp" alt="Tela do trabalho FilmesPLN" width="960" height="477" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo webapp"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1.5" y="2.5" width="13" height="11"></rect><path d="M1.5 5.5h13M6 8.5l-1.5 1.5L6 11.5M10 8.5l1.5 1.5-1.5 1.5"></path></svg><span class="sr-only">Modalidade: </span>Web app</p>
+<h3><a class="card-link" href="https://huggingface.co/spaces/joabeba/pln-trabalho-final" target="_blank" rel="noopener">FilmesPLN</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Kaike Ventura Tuerpe, Luana Beatriz Nitsche, Pedro Henrique Ortunio e Thiago Bodnar</p>
+<p class="resumo">Sinopses e críticas de filmes do TMDB foram coletadas, preparadas e transformadas em oito representações, aplicadas a oito tarefas de PLN: busca, recomendação, agrupamento, classificação, análise de sentimentos, entidades e relações e uso de LLMs na interpretação da consulta, no sentimento e em perguntas com RAG. O site de demonstração reúne busca, filmes parecidos, classificação, sentimento, entidades e perguntas, além de uma página com a metodologia, os resultados e a avaliação crítica.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Filmes</li><li>RAG</li><li>BERT</li></ul>
+<ul class="meta"><li><span class="sr-only">Turma: </span>PLN 2026.2</li><li><a href="https://huggingface.co/spaces/joabeba/pln-trabalho-final" target="_blank" rel="noopener">Abrir demo<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/KaikeDev/PLN/tree/trabalho-4" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+<li data-modo="webapp" data-busca="Improvisa — Receitas com PLN Alana Cristina Andreazza, Beatriz Moresco Joaquim, Caio Abrão Manarim, Haiko Rüdiger e Letícia Fruet Processamento de Linguagem Natural Recomendação de receitas RAG">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/improvisa-1.webp" alt="Tela do trabalho Improvisa — Receitas com PLN" width="960" height="724" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo webapp"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1.5" y="2.5" width="13" height="11"></rect><path d="M1.5 5.5h13M6 8.5l-1.5 1.5L6 11.5M10 8.5l1.5 1.5-1.5 1.5"></path></svg><span class="sr-only">Modalidade: </span>Web app</p>
+<h3><a class="card-link" href="https://improvisa.receitas-pln.workers.dev/" target="_blank" rel="noopener">Improvisa — Receitas com PLN</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Alana Cristina Andreazza, Beatriz Moresco Joaquim, Caio Abrão Manarim, Haiko Rüdiger e Letícia Fruet</p>
+<p class="resumo">Aplicação web que recomenda receitas a partir dos ingredientes e das restrições informadas pelo usuário, usando uma base de 620 receitas do TudoGostoso, busca por termos com TF-IDF e similaridade de cosseno, filtros de equipamentos e RAG com o Cloudflare Workers AI para explicar as recomendações. Nos testes, a busca guiada melhorou a correspondência dos termos e a filtragem de equipamentos em relação ao TF-IDF sem filtros, e as explicações geradas por IA enriqueceram as recomendações, embora com limitações em consultas com restrições de equipamentos.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Processamento de Linguagem Natural</li><li>Recomendação de receitas</li><li>RAG</li></ul>
+<ul class="meta"><li><span class="sr-only">Turma: </span>PLN 2026.2</li><li><a href="https://improvisa.receitas-pln.workers.dev/" target="_blank" rel="noopener">Abrir demo<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/LetFruet/PLN_2026-2_not" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+<li data-modo="webapp" data-busca="Reputação dos clubes nas notícias: análise com LLM das matérias do Lance! Felipe Giovanella, Gustavo Henrique Campestrini, Nicolas Ceruti e Pedro Krubniki Albuquerque LLM análise de reputação futebol">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/reputacao-1.webp" alt="Tela do trabalho Reputação dos clubes nas notícias: análise com LLM das matérias do Lance!" width="960" height="600" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo webapp"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1.5" y="2.5" width="13" height="11"></rect><path d="M1.5 5.5h13M6 8.5l-1.5 1.5L6 11.5M10 8.5l1.5 1.5-1.5 1.5"></path></svg><span class="sr-only">Modalidade: </span>Web app</p>
+<h3><a class="card-link" href="https://pkalbuquerque.github.io/pln/painel/painel_reputacao.html" target="_blank" rel="noopener">Reputação dos clubes nas notícias: análise com LLM das matérias do Lance!</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Felipe Giovanella, Gustavo Henrique Campestrini, Nicolas Ceruti e Pedro Krubniki Albuquerque</p>
+<p class="resumo">O trabalho mede como a cobertura do portal Lance! afeta a reputação de 12 grandes clubes do futebol brasileiro: 1.892 notícias de maio a novembro de 2026 foram raspadas e pré-processadas, e um LLM (Google Gemini) extraiu delas 2.209 eventos de reputação, cada um com clube, tema e impacto de −2 a +2, exibidos num painel web interativo com índice semanal, momentos decisivos e comparação entre clubes. Lesões, disciplina e saídas de jogadores foram os temas que mais derrubaram a reputação, e desempenho, contratações e categorias de base os que mais a elevaram; Flamengo, Cruzeiro e Fluminense tiveram os índices médios mais altos, enquanto Corinthians e São Paulo ficaram no negativo.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>LLM</li><li>análise de reputação</li><li>futebol</li></ul>
+<ul class="meta"><li><span class="sr-only">Turma: </span>PLN 2026.2</li><li><a href="https://pkalbuquerque.github.io/pln/painel/painel_reputacao.html" target="_blank" rel="noopener">Abrir demo<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/nicolas-ceruti/pln" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+<li data-modo="poster" data-busca="Assistente de Instruções de Trabalho: RAG com agentes que citam as fontes Luiza Helena da Silva Meira RAG agentes de LLM embeddings multilíngues">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/luiza-1.webp" alt="Tela do trabalho Assistente de Instruções de Trabalho: RAG com agentes que citam as fontes" width="960" height="600" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo poster"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="1.5" width="10" height="13"></rect><path d="M5.5 5h5M5.5 8h5M5.5 11h3"></path></svg><span class="sr-only">Modalidade: </span>Pôster digital</p>
+<h3><a class="card-link" href="posteres/luiza-poster.pdf" target="_blank" rel="noopener">Assistente de Instruções de Trabalho: RAG com agentes que citam as fontes</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Luiza Helena da Silva Meira</p>
+<p class="resumo">Assistente que responde perguntas sobre as 134 Instruções de Trabalho de uma fábrica de confecção de roupas, divididas em 2.661 trechos e convertidas em vetores pelo multilingual-e5-base, com um fluxo de quatro agentes (Planejador, Recuperador, Redator e Crítico) que cita as fontes e se abstém quando o escore fica abaixo do limiar de 0,853. O E5 trouxe a IT certa em 4 de 4 perguntas de teste e as perguntas de fora das ITs foram barradas sem chamar o gerador, mas o limiar vale só para este corpus e o modelo local Qwen2.5-0,5B gerou respostas rasas.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>RAG</li><li>agentes de LLM</li><li>embeddings multilíngues</li></ul>
+<ul class="meta"><li><span class="sr-only">Turma: </span>PLN 2026.2</li><li><a href="posteres/luiza-poster.pdf" target="_blank" rel="noopener">Abrir pôster<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/TITEXCOTTON/Extra-o-de-IT-s/blob/main/aula12_RAG/Poster_PLN_Luiza.pptx" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+<li data-modo="poster" data-busca="Busca inteligente em licitações públicas Vitor Hugo Koehler e Daniel Melere Loes Licitações públicas Recuperação de informação Reranqueamento">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/licitacoes-1.webp" alt="Tela do trabalho Busca inteligente em licitações públicas" width="960" height="600" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo poster"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="1.5" width="10" height="13"></rect><path d="M5.5 5h5M5.5 8h5M5.5 11h3"></path></svg><span class="sr-only">Modalidade: </span>Pôster digital</p>
+<h3><a class="card-link" href="posteres/licitacoes.html" target="_blank" rel="noopener">Busca inteligente em licitações públicas</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Vitor Hugo Koehler e Daniel Melere Loes</p>
+<p class="resumo">O trabalho compara TF-IDF, BERTimbau, busca híbrida por fusão de rankings (RRF) e reranqueamento com mMARCO MiniLM na recuperação de 66 atos de licitação de Blumenau publicados no Diário Oficial dos Municípios de Santa Catarina, verificando a relevância dos cinco primeiros resultados em 24 consultas. O reranqueamento obteve a maior Precision@5 nos dois grupos de consultas (28,3% contra 23,3% do BERTimbau nas consultas novas), mas os julgamentos de relevância foram definidos com auxílio de IA e aguardam revisão independente.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Licitações públicas</li><li>Recuperação de informação</li><li>Reranqueamento</li></ul>
+<ul class="meta"><li><span class="sr-only">Turma: </span>PLN 2026.2</li><li><a href="posteres/licitacoes.html" target="_blank" rel="noopener">Abrir pôster<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/Danielloes/Processamento-de-Linguagem-Natural/tree/unidade-4-mostra-virtual" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+<li data-modo="poster" data-busca="Family History Search: busca de sobrenomes e reconstrução de histórias de família em jornais da Hemeroteca Digital Brasileira Jessé Antônio Effting Serpa, Wesley Zeitz de Paula, Gustavo Henrique Junkes, Pablo Sautzner e Lucas Edgar Cardoso Genealogia Extração de informações OCR">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/family-1.webp" alt="Tela do trabalho Family History Search: busca de sobrenomes e reconstrução de histórias de família em jornais da Hemeroteca Digital Brasileira" width="960" height="600" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo poster"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="1.5" width="10" height="13"></rect><path d="M5.5 5h5M5.5 8h5M5.5 11h3"></path></svg><span class="sr-only">Modalidade: </span>Pôster digital</p>
+<h3><a class="card-link" href="https://furb-my.sharepoint.com/:b:/r/personal/jaeserpa_furb_br/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjaeserpa%5Ffurb%5Fbr%2FDocuments%2Fposter%2Dfamily%2Dhistory%2Dsearch%2Epdf&amp;parent=%2Fpersonal%2Fjaeserpa%5Ffurb%5Fbr%2FDocuments&amp;share=cQr9QWkyGY7rSbBOLOCOtdNNEgUD8bMcxWI5LZ3B%2D0OXLXZHkQ" target="_blank" rel="noopener">Family History Search: busca de sobrenomes e reconstrução de histórias de família em jornais da Hemeroteca Digital Brasileira</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Jessé Antônio Effting Serpa, Wesley Zeitz de Paula, Gustavo Henrique Junkes, Pablo Sautzner e Lucas Edgar Cardoso</p>
+<p class="resumo">O projeto busca sobrenomes nos jornais digitalizados da Hemeroteca Digital Brasileira, de OCR ruidoso, e reúne 8.742 ocorrências de 10 sobrenomes em 182 periódicos (1849–2023), extraindo pessoas, datas, eventos e relações de parentesco com regras e spaCy, agrupando as menções com RapidFuzz e exibindo linha do tempo, árvore e fichas ligadas aos recortes numa aplicação web. A releitura dos trechos com OCR local (Tesseract) corrigiu casos pontuais, mas não melhorou a média do acervo, e ainda falta um gabarito anotado para medir precisão e cobertura.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Genealogia</li><li>Extração de informações</li><li>OCR</li></ul>
+<ul class="meta"><li><span class="sr-only">Turma: </span>PLN 2026.2</li><li><a href="https://furb-my.sharepoint.com/:b:/r/personal/jaeserpa_furb_br/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjaeserpa%5Ffurb%5Fbr%2FDocuments%2Fposter%2Dfamily%2Dhistory%2Dsearch%2Epdf&amp;parent=%2Fpersonal%2Fjaeserpa%5Ffurb%5Fbr%2FDocuments&amp;share=cQr9QWkyGY7rSbBOLOCOtdNNEgUD8bMcxWI5LZ3B%2D0OXLXZHkQ" target="_blank" rel="noopener">Abrir pôster<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/jesseantonio/family-history-search" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+<li data-modo="poster" data-busca="Vagas de tecnologia sob a lupa do PLN Gabriel Schroeder Alfarth e Davi Deschamps Processamento de linguagem natural Extração de informações Modelos de linguagem">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/vagas-1.webp" alt="Tela do trabalho Vagas de tecnologia sob a lupa do PLN" width="960" height="540" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo poster"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="1.5" width="10" height="13"></rect><path d="M5.5 5h5M5.5 8h5M5.5 11h3"></path></svg><span class="sr-only">Modalidade: </span>Pôster digital</p>
+<h3><a class="card-link" href="https://mostra-pln-vagas-tecnologia.blossomingpesto2.chatgpt.site/" target="_blank" rel="noopener">Vagas de tecnologia sob a lupa do PLN</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Gabriel Schroeder Alfarth e Davi Deschamps</p>
+<p class="resumo">O projeto analisa 550 anúncios de vagas de tecnologia coletados pela API da Adzuna e compara, numa amostra de 30 vagas, a extração de título, senioridade e tecnologias feita pelo modelo local Qwen2.5-1.5B-Instruct com a de regras da etapa anterior. As regras obtiveram F1 de 75,7% contra 71,4% do modelo, que atendeu diretamente ao esquema JSON em só 2 das 30 respostas e teve omissões e informações sem apoio no texto; a referência foi assistida por IA, sem validação humana independente.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Processamento de linguagem natural</li><li>Extração de informações</li><li>Modelos de linguagem</li></ul>
+<ul class="meta"><li><span class="sr-only">Turma: </span>PLN 2026.2</li><li><a href="https://mostra-pln-vagas-tecnologia.blossomingpesto2.chatgpt.site/" target="_blank" rel="noopener">Abrir pôster<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/davi-deschamps/trabalho-3-pln-vagas-tecnologia/tree/main/unidade4" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+<li data-modo="repo" data-busca="Chat para buscar recomendações de jogos Ana Cunha, Joao Lavina, Nicoly Keyssiane Lima Araujo e Sergio RAG Word2Vec Reviews da Steam">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/jogos-1.webp" alt="Tela do trabalho Chat para buscar recomendações de jogos" width="461" height="331" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo repo"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="4.5" cy="3.5" r="1.75"></circle><circle cx="4.5" cy="12.5" r="1.75"></circle><circle cx="11.5" cy="5.5" r="1.75"></circle><path d="M4.5 5.25v5.5M11.5 7.25c0 2.5-3 2.5-5.5 3.75"></path></svg><span class="sr-only">Modalidade: </span>Repositório</p>
+<h3><a class="card-link" href="https://colab.research.google.com/drive/1ZK7qpswf1Ji6anTVL2TFMuGcGh0GijTc" target="_blank" rel="noopener">Chat para buscar recomendações de jogos</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Ana Cunha, Joao Lavina, Nicoly Keyssiane Lima Araujo e Sergio</p>
+<p class="resumo">Assistente conversacional que responde perguntas sobre jogos da Steam com base em 1.520 reviews em português de 14 jogos, combinando pré-processamento com spaCy, Word2Vec treinado nas reviews, extração de relações aspecto–opinião, busca semântica com MMR e respostas geradas pelo Qwen2.5-7B-Instruct local, com citação das reviews. A busca recuperou reviews com similaridade de 0,84 a 0,88 e as respostas sintetizaram queixas recorrentes, mas o modelo chegou a inventar contagens e o Word2Vec perde a negação, pontos tratados com um prompt mais restritivo e checagem automática das citações.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>RAG</li><li>Word2Vec</li><li>Reviews da Steam</li></ul>
+<ul class="meta"><li><span class="sr-only">Turma: </span>PLN 2026.2</li><li><a href="https://colab.research.google.com/drive/1ZK7qpswf1Ji6anTVL2TFMuGcGh0GijTc" target="_blank" rel="noopener">Abrir notebook<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+<li data-modo="repo" data-busca="Modelo RAG top 100 Wikipedia André Luiz de Souza Nunes, Grégori Pintarelli, Jaqueline Klegin e Matheus Eduardo Processamento de Linguagem Natural RAG Wikipedia">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/wikipedia-1.webp" alt="Tela do trabalho Modelo RAG top 100 Wikipedia" width="960" height="540" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo repo"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="4.5" cy="3.5" r="1.75"></circle><circle cx="4.5" cy="12.5" r="1.75"></circle><circle cx="11.5" cy="5.5" r="1.75"></circle><path d="M4.5 5.25v5.5M11.5 7.25c0 2.5-3 2.5-5.5 3.75"></path></svg><span class="sr-only">Modalidade: </span>Repositório</p>
+<h3><a class="card-link" href="https://github.com/GregoriPintarelli/Trabalho-PLN-2026/tree/main" target="_blank" rel="noopener">Modelo RAG top 100 Wikipedia</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>André Luiz de Souza Nunes, Grégori Pintarelli, Jaqueline Klegin e Matheus Eduardo</p>
+<p class="resumo">Chatbot local que responde com base nos top 100 artigos da Wikipedia em inglês, usando chunking para particionar os textos e RAG para recuperar os trechos relevantes à pergunta do usuário. O sistema roda inteiramente na máquina local, com o modelo de linguagem no Ollama, uma API em Python e um site como interface.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Processamento de Linguagem Natural</li><li>RAG</li><li>Wikipedia</li></ul>
+<ul class="meta"><li><span class="sr-only">Turma: </span>PLN 2026.2</li><li><a href="https://github.com/GregoriPintarelli/Trabalho-PLN-2026/tree/main" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+<li data-modo="repo" data-busca="Steam Atlas: busca e recomendação de jogos com processamento de linguagem natural Bernardo Chiamolera, Matheus Gamba de Oliveira, Thierry Zancanaro e Vinícius Estrázulas Mattos Processamento de linguagem natural Recomendação de jogos Steam">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/steamatlas-1.webp" alt="Tela do trabalho Steam Atlas: busca e recomendação de jogos com processamento de linguagem natural" width="819" height="656" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo repo"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="4.5" cy="3.5" r="1.75"></circle><circle cx="4.5" cy="12.5" r="1.75"></circle><circle cx="11.5" cy="5.5" r="1.75"></circle><path d="M4.5 5.25v5.5M11.5 7.25c0 2.5-3 2.5-5.5 3.75"></path></svg><span class="sr-only">Modalidade: </span>Repositório</p>
+<h3><a class="card-link" href="https://github.com/bchiamolera/PLN_SteamRecommend" target="_blank" rel="noopener">Steam Atlas: busca e recomendação de jogos com processamento de linguagem natural</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Bernardo Chiamolera, Matheus Gamba de Oliveira, Thierry Zancanaro e Vinícius Estrázulas Mattos</p>
+<p class="resumo">O Steam Atlas apoia a descoberta de jogos com descrições, gêneros, tags e avaliações de 179.464 jogos e 395.256 avaliações em inglês da Steam, combinando representações BoW e TF-IDF, agrupamento com K-Means, busca por Word2Vec, BERT, BM25 e MiniLM com fusão de rankings (RRF), classificação, análises de sentimentos, entidades e relações e um agente conversacional opcional. TF-IDF com K-Means produziu dez grupos temáticos interpretáveis e o classificador TF-IDF com Regressão Logística obteve F1 macro de 0,873 e ROC-AUC de 0,944 em 20.000 avaliações de teste, mas a qualidade geral das recomendações ainda requer avaliação humana independente.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Processamento de linguagem natural</li><li>Recomendação de jogos</li><li>Steam</li></ul>
+<ul class="meta"><li><span class="sr-only">Turma: </span>PLN 2026.2</li><li><a href="https://github.com/bchiamolera/PLN_SteamRecommend" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+</ul>
+</section>
+
+</main>
+
+<footer class="rodape">
+<div class="conteiner">
+<a href="https://dsc.furb.br/" class="logo-inst" aria-label="Site do Departamento de Sistemas e Computação da FURB"><img src="assets/logo-dsc-furb.png" alt="Departamento de Sistemas e Computação da FURB" width="162" height="36"></a>
+<p>Processamento de Linguagem Natural · Ciência da Computação · Universidade Regional de Blumenau (FURB) · Prof. Dr. Maiko Rafael Spiess</p>
+<p>Novos trabalhos entram na mostra à medida que as entregas são concluídas.</p>
+</div>
+</footer>
+</body>
+</html>
