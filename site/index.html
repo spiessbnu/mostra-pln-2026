@@ -35,9 +35,9 @@
 <div class="filtros-grupo" role="group" aria-labelledby="filtro-rotulo">
 <p id="filtro-rotulo" class="rotulo">Modalidade</p>
 <ul class="filtros">
-<li><button type="button" class="filtro" data-modo="todos" aria-pressed="true">Todos <span class="n">(13)</span></button></li>
-<li><button type="button" class="filtro" data-modo="webapp" aria-pressed="false">Web app <span class="n">(4)</span></button></li>
-<li><button type="button" class="filtro" data-modo="poster" aria-pressed="false">Pôster digital <span class="n">(5)</span></button></li>
+<li><button type="button" class="filtro" data-modo="todos" aria-pressed="true">Todos <span class="n">(22)</span></button></li>
+<li><button type="button" class="filtro" data-modo="webapp" aria-pressed="false">Web app <span class="n">(10)</span></button></li>
+<li><button type="button" class="filtro" data-modo="poster" aria-pressed="false">Pôster digital <span class="n">(8)</span></button></li>
 <li><button type="button" class="filtro" data-modo="repo" aria-pressed="false">Repositório <span class="n">(4)</span></button></li>
 </ul>
 </div>
@@ -46,7 +46,7 @@
 <input id="busca" type="search" placeholder="ex.: RAG, sentimento, NER" autocomplete="off">
 </div>
 </div>
-<p id="contagem" class="contagem" role="status">13 projetos</p>
+<p id="contagem" class="contagem" role="status">22 projetos</p>
 </div>
 
 <section aria-labelledby="lista-titulo">
@@ -72,6 +72,21 @@
 </div>
 </article>
 </li>
+<li data-modo="webapp" data-busca="CINEBOT: recomendação de filmes a partir de resenhas do Letterboxd Aline Sabel e Henrique André Oneda Letterboxd Recomendação Chatbot">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/cinebot-1.webp" alt="Tela do trabalho CINEBOT: recomendação de filmes a partir de resenhas do Letterboxd" width="960" height="600" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo webapp"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1.5" y="2.5" width="13" height="11"></rect><path d="M1.5 5.5h13M6 8.5l-1.5 1.5L6 11.5M10 8.5l1.5 1.5-1.5 1.5"></path></svg><span class="sr-only">Modalidade: </span>Web app</p>
+<h3><a class="card-link" href="https://huggingface.co/spaces/line127/cinebot" target="_blank" rel="noopener">CINEBOT: recomendação de filmes a partir de resenhas do Letterboxd</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Aline Sabel e Henrique André Oneda</p>
+<p class="resumo">Chatbot com RAG e memória de conversa sobre 1.269 resenhas de 116 filmes coletadas do Letterboxd, com as fichas técnicas dos filmes, que detecta gênero e título por regras, recupera no máximo duas resenhas por filme e gera a resposta com o Qwen2.5-7B-Instruct, abstendo-se quando as resenhas não cobrem o assunto. O LLM também traduz a pergunta em português para palavras-chave em inglês, o que permite buscar numa base majoritariamente em inglês; a versão web usa BM25 no lugar dos embeddings do notebook, e a verificação se limitou a testes de calibração, sem avaliação quantitativa.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Letterboxd</li><li>Recomendação</li><li>Chatbot</li></ul>
+<ul class="meta"><li><a href="https://huggingface.co/spaces/line127/cinebot" target="_blank" rel="noopener">Abrir demo<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/OnedaHenrique/PLN-Letterboxd/tree/main" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
 <li data-modo="webapp" data-busca="FilmesPLN Kaike Ventura Tuerpe, Luana Beatriz Nitsche, Pedro Henrique Ortunio e Thiago Bodnar Filmes RAG BERT">
 <article class="card">
 <div class="thumb">
@@ -84,6 +99,21 @@
 <p class="resumo">Sinopses e críticas de filmes do TMDB foram coletadas, preparadas e transformadas em oito representações, aplicadas a oito tarefas de PLN: busca, recomendação, agrupamento, classificação, análise de sentimentos, entidades e relações e uso de LLMs na interpretação da consulta, no sentimento e em perguntas com RAG. O site de demonstração reúne busca, filmes parecidos, classificação, sentimento, entidades e perguntas, além de uma página com a metodologia, os resultados e a avaliação crítica.</p>
 <ul class="kws" aria-label="Palavras-chave"><li>Filmes</li><li>RAG</li><li>BERT</li></ul>
 <ul class="meta"><li><a href="https://huggingface.co/spaces/joabeba/pln-trabalho-final" target="_blank" rel="noopener">Abrir demo<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/KaikeDev/PLN/tree/trabalho-4" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+<li data-modo="webapp" data-busca="GameMatch — Recomendador Semântico de Jogos Gabriel Ribas Cestari e Thomas Augusto Haskel Recomendação de jogos RAG Busca semântica">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/gamematch-1.webp" alt="Tela do trabalho GameMatch — Recomendador Semântico de Jogos" width="960" height="600" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo webapp"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1.5" y="2.5" width="13" height="11"></rect><path d="M1.5 5.5h13M6 8.5l-1.5 1.5L6 11.5M10 8.5l1.5 1.5-1.5 1.5"></path></svg><span class="sr-only">Modalidade: </span>Web app</p>
+<h3><a class="card-link" href="https://gamematch-pln.streamlit.app/" target="_blank" rel="noopener">GameMatch — Recomendador Semântico de Jogos</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Gabriel Ribas Cestari e Thomas Augusto Haskel</p>
+<p class="resumo">Aplicação web que recomenda jogos a partir de descrições em português ou inglês, sobre uma base de 1.000 jogos do Backloggd (1980–2027, 22 gêneros e 68 plataformas) com as sinopses originais em inglês, combinando busca semântica local com embeddings multilíngues (paraphrase-multilingual-MiniLM-L12-v2), filtros estruturados, trechos-evidência da sinopse e um agente opcional com o Gemini que gera explicações em JSON com validação estrita dos IDs. A expansão do catálogo e a busca bilíngue levaram a consulta “racing” a 5 de 5 jogos de corrida no top-5 e reduziram falsos positivos em buscas de terror e RPG.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Recomendação de jogos</li><li>RAG</li><li>Busca semântica</li></ul>
+<ul class="meta"><li><a href="https://gamematch-pln.streamlit.app/" target="_blank" rel="noopener">Abrir demo<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/ThomasAugustoH/processamento-linguagem-natural" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
 </div>
 </article>
 </li>
@@ -102,6 +132,36 @@
 </div>
 </article>
 </li>
+<li data-modo="webapp" data-busca="Literary Genre Classifier: classificação de gêneros e recomendação de livros do Project Gutenberg com PLN João Eduardo Cappellari Trevisol, Marcelli Rita Harbs e Matheus Ohrt Perazzo Leite Galvão Sistemas de recomendação Embeddings semânticos RAG">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/literary-1.webp" alt="Tela do trabalho Literary Genre Classifier: classificação de gêneros e recomendação de livros do Project Gutenberg com PLN" width="960" height="600" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo webapp"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1.5" y="2.5" width="13" height="11"></rect><path d="M1.5 5.5h13M6 8.5l-1.5 1.5L6 11.5M10 8.5l1.5 1.5-1.5 1.5"></path></svg><span class="sr-only">Modalidade: </span>Web app</p>
+<h3><a class="card-link" href="https://literary-genre-classifier.onrender.com/" target="_blank" rel="noopener">Literary Genre Classifier: classificação de gêneros e recomendação de livros do Project Gutenberg com PLN</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>João Eduardo Cappellari Trevisol, Marcelli Rita Harbs e Matheus Ohrt Perazzo Leite Galvão</p>
+<p class="resumo">O projeto classifica e recomenda 312 obras em inglês de domínio público do Project Gutenberg, comparando BoW, TF-IDF, Word2Vec e Sentence-BERT em classificação de gêneros, recomendação por similaridade e visualização 3D, numa aplicação com catálogo, buscas, recomendações e um chatbot com RAG que explica as sugestões com base nas sinopses. O TF-IDF foi a melhor representação na classificação de 18 gêneros (acurácia de 0,618 e F1 macro de 0,405), e a fusão TF-IDF + BERT por RRF deu a melhor recomendação (Precision@5 de 0,400 e MRR de 0,598).</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Sistemas de recomendação</li><li>Embeddings semânticos</li><li>RAG</li></ul>
+<ul class="meta"><li><a href="https://literary-genre-classifier.onrender.com/" target="_blank" rel="noopener">Abrir demo<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/marcelliharbs/literary-genre-classifier" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+<li data-modo="webapp" data-busca="Panela Aberta: busca de receitas por ingredientes Pedro Henrique Vilela de Oliveira Pacheco Processamento de linguagem natural Recomendação de receitas Busca por ingredientes">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/panela-1.webp" alt="Tela do trabalho Panela Aberta: busca de receitas por ingredientes" width="960" height="600" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo webapp"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1.5" y="2.5" width="13" height="11"></rect><path d="M1.5 5.5h13M6 8.5l-1.5 1.5L6 11.5M10 8.5l1.5 1.5-1.5 1.5"></path></svg><span class="sr-only">Modalidade: </span>Web app</p>
+<h3><a class="card-link" href="https://panela-aberta.pages.dev/" target="_blank" rel="noopener">Panela Aberta: busca de receitas por ingredientes</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Pedro Henrique Vilela de Oliveira Pacheco</p>
+<p class="resumo">Aplicação web que recomenda receitas a partir dos ingredientes que a pessoa tem em casa, com 120 receitas coletadas do TudoGostoso e organizadas em SQLite, aceitando pedidos em linguagem natural que combinam restrições alimentares, tempo de preparo, máximo de calorias e mínimo de proteína por porção, com estimativas nutricionais calculadas a partir da USDA FoodData Central. A demonstração pública usa busca por regras, que mostra os ingredientes disponíveis, os que faltam e o modo de preparo; a integração opcional com o Gemini 3.1 Flash-Lite, com chave no servidor, interpreta preferências e escolhe entre as receitas candidatas, com validação do JSON e retorno às regras em caso de falha.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Processamento de linguagem natural</li><li>Recomendação de receitas</li><li>Busca por ingredientes</li></ul>
+<ul class="meta"><li><a href="https://panela-aberta.pages.dev/" target="_blank" rel="noopener">Abrir demo<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/PHPacheco/panela-aberta" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
 <li data-modo="webapp" data-busca="Reputação dos clubes nas notícias: análise com LLM das matérias do Lance! Felipe Giovanella, Gustavo Henrique Campestrini, Nicolas Ceruti e Pedro Krubniki Albuquerque LLM análise de reputação futebol">
 <article class="card">
 <div class="thumb">
@@ -117,6 +177,36 @@
 </div>
 </article>
 </li>
+<li data-modo="webapp" data-busca="Scrape Journal: consulta a um acervo de notícias com geração de respostas e fontes Maria Eduarda Nascimento, Helena Maria da Luz, Carlos Eduardo Soler e Pedro Scarelli Processamento de linguagem natural Recuperação de informação RAG">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/scrape-1.webp" alt="Tela do trabalho Scrape Journal: consulta a um acervo de notícias com geração de respostas e fontes" width="960" height="600" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo webapp"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1.5" y="2.5" width="13" height="11"></rect><path d="M1.5 5.5h13M6 8.5l-1.5 1.5L6 11.5M10 8.5l1.5 1.5-1.5 1.5"></path></svg><span class="sr-only">Modalidade: </span>Web app</p>
+<h3><a class="card-link" href="https://scrape-journal-web.vercel.app" target="_blank" rel="noopener">Scrape Journal: consulta a um acervo de notícias com geração de respostas e fontes</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Maria Eduarda Nascimento, Helena Maria da Luz, Carlos Eduardo Soler e Pedro Scarelli</p>
+<p class="resumo">Aplicação web que responde perguntas em linguagem natural sobre 1.368 notícias de portais do grupo Globo (jornalismo, entretenimento e esporte, de junho a outubro de 2026), com títulos, subtítulos, categorias, datas e links, recuperando as notícias por TF-IDF e similaridade do cosseno e gerando a resposta com o Google Gemini, com indicação das fontes. Em 22 perguntas, a busca híbrida recuperou ao menos uma fonte esperada em 12 das 16 respondíveis (75%), contra 10 da busca simples, e o prompt final reconheceu as seis perguntas sem resposta esperada, mas deixou cinco respondíveis sem resposta.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Processamento de linguagem natural</li><li>Recuperação de informação</li><li>RAG</li></ul>
+<ul class="meta"><li><a href="https://scrape-journal-web.vercel.app" target="_blank" rel="noopener">Abrir demo<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/cesoler/scrape-journal-web" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+<li data-modo="webapp" data-busca="Triagem de sintomas com o corpus NHS Health A-Z: chat com LLM e RAG Guilherme Moll Silva Triagem de sintomas RAG LLM">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/triagem-1.webp" alt="Tela do trabalho Triagem de sintomas com o corpus NHS Health A-Z: chat com LLM e RAG" width="960" height="600" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo webapp"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1.5" y="2.5" width="13" height="11"></rect><path d="M1.5 5.5h13M6 8.5l-1.5 1.5L6 11.5M10 8.5l1.5 1.5-1.5 1.5"></path></svg><span class="sr-only">Modalidade: </span>Web app</p>
+<h3><a class="card-link" href="https://guimoll.github.io/processamento-linguagem-natural/unidade4/" target="_blank" rel="noopener">Triagem de sintomas com o corpus NHS Health A-Z: chat com LLM e RAG</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Guilherme Moll Silva</p>
+<p class="resumo">Chat web que recebe a descrição de um sintoma, em português ou inglês, estima o nível de urgência (emergência, urgente, não urgente ou autocuidado) com o classificador TF-IDF + Regressão Logística da Unidade 3 rodando no navegador, recupera por TF-IDF os 5 trechos mais próximos entre 24.159 passagens de 3.530 páginas do NHS Health A to Z e usa o Gemini, com a chave do próprio usuário, para traduzir a mensagem e redigir a resposta citando as páginas (RAG). No teste com 478 textos, a regra do mais grave reduziu de 10 para 3 as emergências rebaixadas (recall de emergência de 0,957), e em 8 frases novas em português a Regressão Logística acertou 2 sozinha, 6 após a tradução pelo Gemini e 8 com Gemini + RAG.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Triagem de sintomas</li><li>RAG</li><li>LLM</li></ul>
+<ul class="meta"><li><a href="https://guimoll.github.io/processamento-linguagem-natural/unidade4/" target="_blank" rel="noopener">Abrir demo<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
 <li data-modo="poster" data-busca="Assistente de Instruções de Trabalho: RAG com agentes que citam as fontes Luiza Helena da Silva Meira RAG agentes de LLM embeddings multilíngues">
 <article class="card">
 <div class="thumb">
@@ -129,6 +219,21 @@
 <p class="resumo">Assistente que responde perguntas sobre as 134 Instruções de Trabalho de uma fábrica de confecção de roupas, divididas em 2.661 trechos e convertidas em vetores pelo multilingual-e5-base, com um fluxo de quatro agentes (Planejador, Recuperador, Redator e Crítico) que cita as fontes e se abstém quando o escore fica abaixo do limiar de 0,853. O E5 trouxe a IT certa em 4 de 4 perguntas de teste e as perguntas de fora das ITs foram barradas sem chamar o gerador, mas o limiar vale só para este corpus e o modelo local Qwen2.5-0,5B gerou respostas rasas.</p>
 <ul class="kws" aria-label="Palavras-chave"><li>RAG</li><li>agentes de LLM</li><li>embeddings multilíngues</li></ul>
 <ul class="meta"><li><a href="posteres/luiza-poster.pdf" target="_blank" rel="noopener">Abrir pôster<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/TITEXCOTTON/Extra-o-de-IT-s/blob/main/aula12_RAG/Poster_PLN_Luiza.pptx" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+<li data-modo="poster" data-busca="Busca de notícias financeiras com TF-IDF, embeddings e RAG Marcos Borgert e Vitor Gustavo Hornburg Processamento de linguagem natural Recuperação de informações RAG">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/financeiras-1.webp" alt="Tela do trabalho Busca de notícias financeiras com TF-IDF, embeddings e RAG" width="960" height="600" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo poster"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="1.5" width="10" height="13"></rect><path d="M5.5 5h5M5.5 8h5M5.5 11h3"></path></svg><span class="sr-only">Modalidade: </span>Pôster digital</p>
+<h3><a class="card-link" href="https://vitorhornburg.github.io/PLN_Furb/" target="_blank" rel="noopener">Busca de notícias financeiras com TF-IDF, embeddings e RAG</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Marcos Borgert e Vitor Gustavo Hornburg</p>
+<p class="resumo">O trabalho compara TF-IDF, embeddings E5 e fusão de rankings (RRF) em 18 consultas sobre 316 notícias financeiras do Status Invest (Negócios, FIIs e Fiagro, de abril a outubro de 2026) e testa RAG local com o Qwen. O E5 encontrou a notícia esperada entre as cinco primeiras nas 18 consultas, contra 16 do TF-IDF, e, após falhas na geração livre, respostas com trechos literais e verificação de cobertura responderam às 12 perguntas e recusaram corretamente os 4 controles, numa avaliação exploratória sem validação humana independente.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Processamento de linguagem natural</li><li>Recuperação de informações</li><li>RAG</li></ul>
+<ul class="meta"><li><a href="https://vitorhornburg.github.io/PLN_Furb/" target="_blank" rel="noopener">Abrir pôster<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/vitorHornburg/PLN_Furb/" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
 </div>
 </article>
 </li>
@@ -174,6 +279,36 @@
 <p class="resumo">O projeto busca sobrenomes nos jornais digitalizados da Hemeroteca Digital Brasileira, de OCR ruidoso, e reúne 8.742 ocorrências de 10 sobrenomes em 182 periódicos (1849–2023), extraindo pessoas, datas, eventos e relações de parentesco com regras e spaCy, agrupando as menções com RapidFuzz e exibindo linha do tempo, árvore e fichas ligadas aos recortes numa aplicação web. A releitura dos trechos com OCR local (Tesseract) corrigiu casos pontuais, mas não melhorou a média do acervo, e ainda falta um gabarito anotado para medir precisão e cobertura.</p>
 <ul class="kws" aria-label="Palavras-chave"><li>Genealogia</li><li>Extração de informações</li><li>OCR</li></ul>
 <ul class="meta"><li><a href="https://furb-my.sharepoint.com/:b:/r/personal/jaeserpa_furb_br/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjaeserpa%5Ffurb%5Fbr%2FDocuments%2Fposter%2Dfamily%2Dhistory%2Dsearch%2Epdf&amp;parent=%2Fpersonal%2Fjaeserpa%5Ffurb%5Fbr%2FDocuments&amp;share=cQr9QWkyGY7rSbBOLOCOtdNNEgUD8bMcxWI5LZ3B%2D0OXLXZHkQ" target="_blank" rel="noopener">Abrir pôster<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/jesseantonio/family-history-search" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+<li data-modo="poster" data-busca="FutebolSentimentos: Representações Vetoriais e Prompt Engineering com Saídas Estruturadas na Análise de Sentimentos de Torcedores Lucas Elias Parisotto e Augusto Klug de Abreu Análise de sentimentos Processamento de linguagem natural Prompt engineering">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/futebolsent-1.webp" alt="Tela do trabalho FutebolSentimentos: Representações Vetoriais e Prompt Engineering com Saídas Estruturadas na Análise de Sentimentos de Torcedores" width="960" height="600" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo poster"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="1.5" width="10" height="13"></rect><path d="M5.5 5h5M5.5 8h5M5.5 11h3"></path></svg><span class="sr-only">Modalidade: </span>Pôster digital</p>
+<h3><a class="card-link" href="https://augusto-klug.github.io/Futebol_PLN/" target="_blank" rel="noopener">FutebolSentimentos: Representações Vetoriais e Prompt Engineering com Saídas Estruturadas na Análise de Sentimentos de Torcedores</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Lucas Elias Parisotto e Augusto Klug de Abreu</p>
+<p class="resumo">O trabalho analisa o sentimento de 3.008 comentários públicos de 25 vídeos dos canais oficiais de Palmeiras e Internacional no YouTube, com coleta automatizada, pré-processamento, representações BoW, TF-IDF, Word2Vec e BERTimbau, busca por similaridade, agrupamento e classificação, e compara dois prompts com saídas estruturadas no modelo Jev sobre 100 comentários rotulados (86 positivos, 8 neutros e 6 negativos). O prompt contextualizado ao futebol alcançou 95% de acurácia e F1 macro de 0,8623, contra 85% e 0,4972 do prompt simples, mas a amostra é desbalanceada e os resultados ainda precisam de validação em dados independentes.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Análise de sentimentos</li><li>Processamento de linguagem natural</li><li>Prompt engineering</li></ul>
+<ul class="meta"><li><a href="https://augusto-klug.github.io/Futebol_PLN/" target="_blank" rel="noopener">Abrir pôster<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/Augusto-Klug/Futebol_PLN" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
+</div>
+</article>
+</li>
+<li data-modo="poster" data-busca="Notícias de futebol com PLN: busca, agrupamento, classificação e perguntas com RAG Henrique Olbrisch Soares Busca semântica RAG Notícias de futebol">
+<article class="card">
+<div class="thumb">
+<img src="assets/img/geglobo-1.webp" alt="Tela do trabalho Notícias de futebol com PLN: busca, agrupamento, classificação e perguntas com RAG" width="960" height="600" loading="lazy" class="ativa">
+</div>
+<div class="card-corpo">
+<p class="selo poster"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="1.5" width="10" height="13"></rect><path d="M5.5 5h5M5.5 8h5M5.5 11h3"></path></svg><span class="sr-only">Modalidade: </span>Pôster digital</p>
+<h3><a class="card-link" href="https://henriqueos12.github.io/PLN/" target="_blank" rel="noopener">Notícias de futebol com PLN: busca, agrupamento, classificação e perguntas com RAG</a></h3>
+<p class="equipe"><span class="sr-only">Equipe: </span>Henrique Olbrisch Soares</p>
+<p class="resumo">O projeto aplica PLN a 500 notícias de futebol do ge.globo publicadas de 4 a 10 de setembro de 2026, comparando BoW, TF-IDF, Word2Vec e BERTimbau em agrupamento, busca e classificação de temas (com rótulos gerados por LLM), extraindo entidades e relações com o spaCy e construindo um chatbot com memória e um RAG com o Qwen2.5-0.5B local, que se abstém quando a pergunta foge da base. O Word2Vec treinado na base formou os grupos mais coesos e a busca híbrida TF-IDF + Word2Vec teve a melhor precisão no top-5 (0,68); o RAG recusou as 13 perguntas fora do assunto, mas acertou só 8 de 32 sobre a base, o que aponta o tamanho do modelo gerador como a principal limitação.</p>
+<ul class="kws" aria-label="Palavras-chave"><li>Busca semântica</li><li>RAG</li><li>Notícias de futebol</li></ul>
+<ul class="meta"><li><a href="https://henriqueos12.github.io/PLN/" target="_blank" rel="noopener">Abrir pôster<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li><li><a href="https://github.com/HenriqueOS12/PLN" target="_blank" rel="noopener">Ver repositório<span class="sr-only"> (abre em nova aba)</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4"></path></svg></a></li></ul>
 </div>
 </article>
 </li>
